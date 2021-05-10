@@ -1,1 +1,1 @@
-Initializes the library
+`CLOUDXR_PUBLIC_API cxrError cxrCreateReceiver(const cxrReceiverDesc* description, cxrReceiverHandle* receiver);`
