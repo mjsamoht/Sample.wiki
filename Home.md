@@ -4,8 +4,11 @@
 
 ## API
 
-[cxrCreateReceiver](cxrCreateReceiver)
-// Initializes the library
+The CloudXR client interface consists of the following 9 APIs:
+* [cxrCreateReceiver](cxrCreateReceiver)  `// Initializes the library`
+
+
+
 cxrCreateReceiver(const cxrReceiverDesc* description, cxrReceiverHandle* receiver);
 // Disconnects and frees resources associated with the session.
 cxrDestroyReceiver(cxrReceiverHandle handle);
