@@ -3,6 +3,8 @@
 ## Overview
 
 ## API
+
+[cxrCreateReceiver](cxrCreateReceiver)
 // Initializes the library
 cxrCreateReceiver(const cxrReceiverDesc* description, cxrReceiverHandle* receiver);
 // Disconnects and frees resources associated with the session.
